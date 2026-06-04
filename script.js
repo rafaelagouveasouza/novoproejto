@@ -1,6 +1,9 @@
-function mostrarMensagem(){
+const botao = document.getElementById("botao");
+const mensagem = document.getElementById("mensagem");
 
-    document.getElementById("mensagem").innerHTML =
-    "A agricultura sustentável utiliza técnicas que preservam o solo, economizam água e reduzem impactos ambientais, garantindo produção para o presente e para o futuro.";
+botao.addEventListener("click", function(){
 
-}
+    mensagem.textContent =
+    "A sustentabilidade na agricultura envolve preservar o solo, economizar água e reduzir impactos ambientais.";
+
+});
