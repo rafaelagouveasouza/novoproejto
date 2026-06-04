@@ -5,63 +5,40 @@
 }
 
 body{
-    font-family:Arial, sans-serif;
     background:#111111;
     color:#f5f2eb;
-    line-height:1.6;
-}
-
-header{
-    text-align:center;
-    padding:40px 20px;
-}
-
-header h1{
-    margin-bottom:10px;
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
 }
 
 main{
     width:80%;
-    max-width:900px;
-    margin:auto;
-}
-
-.imagem img{
-    width:100%;
-    border-radius:10px;
-}
-
-.conteudo{
-    margin-top:30px;
+    max-width:700px;
     text-align:center;
 }
 
-h2{
-    margin-bottom:15px;
+h1{
+    margin-bottom:20px;
+}
+
+p{
+    line-height:1.6;
+    margin-bottom:20px;
 }
 
 button{
-    margin-top:20px;
     padding:12px 20px;
     border:none;
     border-radius:5px;
     cursor:pointer;
-    background:#d8d3c8;
+    background:#f5f2eb;
     color:#111111;
-    font-weight:bold;
-}
-
-button:hover{
-    opacity:0.9;
 }
 
 #mensagem{
     margin-top:20px;
-    color:#a5d6a7;
-}
-
-footer{
-    text-align:center;
-    padding:30px;
-    margin-top:40px;
+    color:#90ee90;
 }
